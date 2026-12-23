@@ -7,6 +7,7 @@ import { CodeCard } from './CodeCard'
 import { ContactButton } from './ContactButton'
 import { DeadpoolMascot } from './DeadpoolMascot'
 import { Narrator } from './Narrator'
+import { ResumeHint } from './ResumeViewer'
 
 const ease = [0.22, 1, 0.36, 1] as const
 // React 18 only knows the lowercase attribute name
@@ -157,6 +158,10 @@ export function Hero() {
             <ContactButton href="#contact" variant="ghost" magnetic>
               Let&apos;s connect
             </ContactButton>
+          </motion.div>
+
+          <motion.div className="mt-5" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8, delay: 1.45 }}>
+            <ResumeHint />
           </motion.div>
 
           {/* Chibi Deadpool: under the buttons on phones/tablets, between the columns on wide screens */}

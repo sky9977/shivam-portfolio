@@ -9,6 +9,7 @@ import { Hero } from './components/Hero'
 import { Learning } from './components/Learning'
 import { Navbar } from './components/Navbar'
 import { Projects } from './components/Projects'
+import { ResumeViewer } from './components/ResumeViewer'
 import { ScrollProgress } from './components/ScrollProgress'
 import { Skills } from './components/Skills'
 import { DanceProvider } from './lib/dance'
@@ -42,6 +43,7 @@ export default function App() {
           <Contact />
         </main>
         <Footer />
+        <ResumeViewer />
       </DanceProvider>
     </MotionConfig>
   )
